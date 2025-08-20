@@ -1,0 +1,2 @@
+- Improved API latency by 38% by profiling hotspots and introducing a write-through cache with Redis.
+- Automated CI/CD using GitHub Actions, reducing deploy time from 30 min to 6 min.

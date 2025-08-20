@@ -1,0 +1,2 @@
+- Reduced phishing click-through by 42% by leading a monthly awareness program and deploying phishing simulations.
+- Implemented ISO 27001-aligned access controls, cutting audit findings from 7 to 1 in two quarters.
